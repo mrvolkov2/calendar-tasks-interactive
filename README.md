@@ -23,9 +23,9 @@
 
 ## ❄️ December Calendar
 
-\<p align="center">
-&#x20; \<img src="./assets/snow\.gif" width="100%" alt="Falling snow animation" />
-\</p>
+<p align="center">
+  <img src="./assets/snow-1.gif" width="100%" alt="Falling snow">
+</p>
 
 | Mon | Tue |  Wed  | Thu | Fri | Sat | Sun |
 | :-: | :-: | :---: | :-: | :-: | :-: | :-: |
@@ -35,9 +35,10 @@
 |  21 |  22 |   23  |  24 |  25 |  26 |  27 |
 |  28 |  29 |   30  |  31 |     |     |     |
 
-\<p align="center">
-&#x20; \<img src="./assets/snow\.gif" width="100%" alt="Falling snow animation" />
-\</p>
+<p align="center">
+  <img src="./assets/snow-1.gif" width="100%" alt="Falling snow">
+</p>
+
 
 ### ⏳ December Progress
 
