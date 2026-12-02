@@ -1,67 +1,69 @@
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00CEC9&height=140&section=header&text=Development%20Diary&fontSize=36&fontColor=ffffff&fontAlignY=32&animation=fadeIn" width="100%"/>
 
-### 📝&nbsp;notes&nbsp;&nbsp;·&nbsp;&nbsp;🗂️&nbsp;plans&nbsp;&nbsp;·&nbsp;&nbsp;📅&nbsp;[calendar](https://mrvolkov2.github.io/calendar-tasks-interactive/)
-![Streak](https://img.shields.io/badge/day%20streak-♾️🔥-2D3748?style=for-the-badge)
-![Last update](https://img.shields.io/badge/updated-02.12.2026-2D3748?style=for-the-badge)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080d1b,50:102a43,100:164e63&height=190&section=header&text=Development%20Diary&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Notes%20%7C%20Plans%20%7C%20Memories&descAlignY=60&descSize=16" width="100%" />
+</p>
 
-</div>
+<p align="center">
+  📝 <b>notes</b> &nbsp;·&nbsp; 🗂️ <b>plans</b> &nbsp;·&nbsp;
+  📅 <a href="https://mrvolkov2.github.io/calendar-tasks-interactive/">calendar</a>
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/day%20streak-%E2%99%BE%EF%B8%8F%F0%9F%94%A5-2D3748?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/updated-02.12.2026-2D3748?style=for-the-badge" />
+</p>
+
+---
 
 # ❄️ December 2026 — My Journal
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080d1b,50:102a43,100:164e63&height=190&section=header&text=December%202026&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=One%20month.%20New%20memories.&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:080d1b,50:102a43,100:164e63\&height=190\&section=header\&text=December%202026\&fontSize=48\&fontColor=ffffff\&animation=twinkling\&fontAlignY=38\&desc=One%20month.%20New%20memories.\&descAlignY=60\&descSize=16)" width="100%" />
-\</p>
-
-\<p align="center">
-&#x20; ✨ \<b>A little space for memories, thoughts and moments.\</b> ✨
-\</p>
+<p align="center">
+  ✨ <b>A little space for memories, thoughts and moments.</b> ✨
+</p>
 
 ---
 
 ## ❄️ December Calendar
 
 <p align="center">
-  <img src="./assets/snow-1.gif" width="100%" alt="Falling snow">
+  <img src="./assets/snow-1.gif" width="100%" alt="Winter stars and falling snow" />
 </p>
 
-| Mon | Tue |  Wed  | Thu | Fri | Sat | Sun |
-| :-: | :-: | :---: | :-: | :-: | :-: | :-: |
-|     |  1  | **2** |  3  |  4  |  5  |  6  |
-|  7  |  8  |   9   |  10 |  11 |  12 |  13 |
-|  14 |  15 |   16  |  17 |  18 |  19 |  20 |
-|  21 |  22 |   23  |  24 |  25 |  26 |  27 |
-|  28 |  29 |   30  |  31 |     |     |     |
+| Mon | Tue | Wed | Thu | Fri | Sat | Sun |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| | 1 | **2** | 3 | 4 | 5 | 6 |
+| 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| 21 | 22 | 23 | 24 | 25 | 26 | 27 |
+| 28 | 29 | 30 | 31 | | | |
 
 <p align="center">
-  <img src="./assets/snow-1.gif" width="100%" alt="Falling snow">
+  <img src="./assets/snow-1.gif" width="100%" alt="Winter stars and falling snow" />
 </p>
-
 
 ### ⏳ December Progress
 
-\<p align="center">
-&#x20; \<b>2 / 31 days passed\</b>
-&#x20; \<br/>
-&#x20; \<sub>6.45% of December completed\</sub>
-\</p>
+<p align="center">
+  <b>2 / 31 days passed</b>
+  <br/>
+  <sub>6.45% of December completed</sub>
+</p>
 
-\<p align="center">
-&#x20; \<code>██░░░░░░░░░░░░░░░░░░░░░░░░░░░\</code>
-\</p>
+<p align="center">
+  <img src="https://progress-bar.xyz/6/?width=500&color=38bdf8&title=December%20Progress" width="100%" alt="December progress" />
+</p>
 
-\<p align="center">
-&#x20; \<i>The month is just beginning ✨\</i>
-\</p>
+<p align="center">
+  <i>The month is just beginning ✨</i>
+</p>
 
 ---
 
 ## 📝 Notes
 
-\<details>
-\<summary>📌 December 1–7\</summary>
+<details>
+<summary>📌 December 1–7</summary>
 
 - [ ] December 1 —
 - [ ] December 2 —
@@ -71,10 +73,10 @@
 - [ ] December 6 —
 - [ ] December 7 —
 
-\</details>
+</details>
 
-\<details>
-\<summary>📌 December 8–14\</summary>
+<details>
+<summary>📌 December 8–14</summary>
 
 - [ ] December 8 —
 - [ ] December 9 —
@@ -84,10 +86,10 @@
 - [ ] December 13 —
 - [ ] December 14 —
 
-\</details>
+</details>
 
-\<details>
-\<summary>📌 December 15–21\</summary>
+<details>
+<summary>📌 December 15–21</summary>
 
 - [ ] December 15 —
 - [ ] December 16 —
@@ -97,10 +99,10 @@
 - [ ] December 20 —
 - [ ] December 21 —
 
-\</details>
+</details>
 
-\<details>
-\<summary>📌 December 22–28\</summary>
+<details>
+<summary>📌 December 22–28</summary>
 
 - [ ] December 22 —
 - [ ] December 23 —
@@ -110,34 +112,34 @@
 - [ ] December 27 —
 - [ ] December 28 —
 
-\</details>
+</details>
 
-\<details>
-\<summary>📌 December 29–31\</summary>
+<details>
+<summary>📌 December 29–31</summary>
 
 - [ ] December 29 —
 - [ ] December 30 —
 - [ ] December 31 —
 
-\</details>
+</details>
 
 ---
 
 ## 🌙 Mood Tracker
 
-|  Date | Mood | Notes |
-| :---: | :--: | :---- |
-|   01  |  😊  |       |
-|   02  |  🙂  |       |
-|   03  |      |       |
-|   04  |      |       |
-|   05  |      |       |
-|   06  |      |       |
-|   07  |      |       |
-| 08–14 |      |       |
-| 15–21 |      |       |
-| 22–28 |      |       |
-| 29–31 |      |       |
+| Date | Mood | Notes |
+|:---:|:---:|:---|
+| 01 | 😊 | |
+| 02 | 🙂 | |
+| 03 | | |
+| 04 | | |
+| 05 | | |
+| 06 | | |
+| 07 | | |
+| 08–14 | | |
+| 15–21 | | |
+| 22–28 | | |
+| 29–31 | | |
 
 **Mood legend:**
 
@@ -154,21 +156,21 @@
 
 **My achievements:**
 
-- [ ]
-- [ ]
-- [ ]
+- [ ] 
+- [ ] 
+- [ ] 
 
 **Best moment of the month:**
 
->
+> 
 
 **What I learned:**
 
->
+> 
 
 **What I want to improve:**
 
->
+> 
 
 ---
 
@@ -182,9 +184,16 @@
 
 ---
 
-\<p align="center">   \<b>❄️ Every day is another page in your story. ❄️\</b>   \<br/>   \<sub>December 2026 · Made with ❤️\</sub> \</p>
+<p align="center">
+  <b>❄️ Every day is another page in your story. ❄️</b>
+  <br/>
+  <sub>December 2026 · Made with ❤️</sub>
+</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:102a43,100:080d1b&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:164e63,50:102a43,100:080d1b\&height=100\&section=footer)" width="100%" /> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:102a43,100:080d1b&height=100&section=footer" width="100%" />
+</p>
+
 
 
 
