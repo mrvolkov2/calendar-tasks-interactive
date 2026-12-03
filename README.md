@@ -13,12 +13,12 @@
 
 > *«Зима — это время тёплого света, горячего чая и добрых мыслей о самом важном»* ☕️
 
-<p align="center">✨ <i>A little space for memories, thoughts and moments.</i> ✨</p>
+<p align="center">🌠 <i>A little space for memories, thoughts and moments.</i> 🌠</p>
 
 <table>
 <tbody>
 
-<!-- ROW 1: CALENDAR + PLANS -->
+<!-- ROW 1: CALENDAR + PROGRESS -->
 <tr>
 <td width="55%" valign="top">
 
@@ -46,22 +46,6 @@
 </td>
 <td width="45%" valign="top">
 
-<details>
-<summary><b>📝 Мои планы</b></summary>
-
-- [ ] 
-- [ ] 
-- [ ] 
-
-</details>
-
-</td>
-</tr>
-
-<!-- ROW 2: PROGRESS + FOCUS -->
-<tr>
-<td width="55%" valign="top">
-
 <!--
   ОБНОВЛЕНИЕ ПРОГРЕССА ВРУЧНУЮ (3 места ниже + дата в бейдже updated вверху):
   1) X / 31 days passed       — X = сегодняшнее число
@@ -87,6 +71,22 @@
   <br/>
   <i>The month is just beginning ✨</i>
 </p>
+
+</details>
+
+</td>
+</tr>
+
+<!-- ROW 2: PLANS + FOCUS -->
+<tr>
+<td width="55%" valign="top">
+
+<details>
+<summary><b>📝 Мои планы</b></summary>
+
+- [ ] 
+- [ ] 
+- [ ] 
 
 </details>
 
@@ -210,20 +210,9 @@
 </td>
 </tr>
 
-<!-- ROW 6: CLOSING PHRASE + DECEMBER RESULTS -->
+<!-- ROW 6: DECEMBER RESULTS (full width) -->
 <tr>
-<td width="55%" valign="middle">
-
-<p align="center">
-❄️ 💙 ⛄ ☕️ ⛄ 💙 ❄️
-<br>
-<b>❄️ Every day is another page in your story. ❄️</b>
-<br>
-<i>December 2026 · Made with ❤️</i>
-</p>
-
-</td>
-<td width="45%" valign="top">
+<td colspan="2" valign="top">
 
 <details>
 <summary><b>🏆 December results</b></summary>
@@ -254,32 +243,69 @@
 </tbody>
 </table>
 
+<p align="center">
+❄️ 💙 ⛄ ☕️ ⛄ 💙 ❄️
+<br>
+<b>❄️ Every day is another page in your story. ❄️</b>
+<br>
+<i>December 2026 · Made with ❤️</i>
+</p>
+
 ---
 
 ## 🗓️ Ноябрь 2026
 
-| Пн | Вт | Ср | Чт | Пт | Сб | Вс |
-|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-|    |    |    |    |    |    | 1  |
-| 2  | 3  | 4  | 5  | 6  | 7  | 8  |
-| 9  | 10 | 11 | 12 | 13 | 14 | 15 |
-| 16 | 17 | 18 | 19 | 20 | 21 | 22 |
-| 23 | 24 | 25 | 26 | 27 | 28 | 29 |
-| 30 |    |    |    |    |    |    |
-
 > *«Осень — это время собирать тёплые моменты, даже когда за окном холодно»* ☕️
 
-## 📍 Мои планы
+<table>
+<tbody>
+<tr>
+<td width="55%" valign="top">
+
+<h3 align="center">🗓️ Календарь</h3>
+
+<table align="center">
+<thead>
+<tr>
+<th align="center">Пн</th><th align="center">Вт</th><th align="center">Ср</th><th align="center">Чт</th><th align="center">Пт</th><th align="center">Сб</th><th align="center">Вс</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"><b>1</b></td></tr>
+<tr><td align="center">2</td><td align="center">3</td><td align="center">4</td><td align="center">5</td><td align="center">6</td><td align="center">7</td><td align="center">8</td></tr>
+<tr><td align="center">9</td><td align="center">10</td><td align="center">11</td><td align="center">12</td><td align="center">13</td><td align="center">14</td><td align="center">15</td></tr>
+<tr><td align="center">16</td><td align="center">17</td><td align="center">18</td><td align="center">19</td><td align="center">20</td><td align="center">21</td><td align="center">22</td></tr>
+<tr><td align="center">23</td><td align="center">24</td><td align="center">25</td><td align="center">26</td><td align="center">27</td><td align="center">28</td><td align="center">29</td></tr>
+<tr><td align="center"><b>30</b></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
+</tbody>
+</table>
+
+</td>
+<td width="45%" valign="top">
+
+<h3 align="center">📍 Мои планы</h3>
+
 - [ ] Новый дизайн для остальных страниц MyRating.
 - [ ] Попробовать 3D motion на странице энциклопедии.
 - [ ] Навести порядок в базе данных.
 - [ ] Новый проект VeloPipec — загрузить на codlod.com.
 
-## 🎯 Текущие задачи
+<h3 align="center">🎯 Текущие задачи</h3>
+
 - [ ] Add news and production on codlod.com.
 - [ ] Add new design for main page MyRating.
 
-📌 **Фокус месяца:** развитие собственных проектов · изучение новых технологий · дизайн и интерфейсы · архитектура проектов.
+<h3 align="center">📌 Фокус месяца</h3>
+
+- 🚀 Развитие собственных проектов.
+- 💻 Изучение новых технологий.
+- 🎨 Дизайн и интерфейсы.
+- ⚙️ Архитектура проектов.
+
+</td>
+</tr>
+</tbody>
+</table>
 
 ---
 
