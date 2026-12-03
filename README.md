@@ -11,7 +11,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/day%20streak-%E2%99%BE%EF%B8%8F%F0%9F%94%A5-2D3748?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/updated-02.12.2026-2D3748?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/updated-03.12.2026-2D3748?style=for-the-badge" />
 </p>
 
 ---
