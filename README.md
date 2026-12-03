@@ -253,12 +253,14 @@
 
 ---
 
-## 🗓️ Ноябрь 2026
+# 🍁 Ноябрь 2026 🍂
 
 > *«Осень — это время собирать тёплые моменты, даже когда за окном холодно»* ☕️
 
 <table>
 <tbody>
+
+<!-- ROW 1: CALENDAR + PLANS -->
 <tr>
 <td width="55%" valign="top">
 
@@ -280,30 +282,154 @@
 </tbody>
 </table>
 
+<div>&nbsp;</div>
+
 </td>
 <td width="45%" valign="top">
 
-<h3 align="center">📍 Мои планы</h3>
+<h3 align="center">📝 Мои планы</h3>
 
 - [ ] Новый дизайн для остальных страниц MyRating.
+
 - [ ] Попробовать 3D motion на странице энциклопедии.
+
 - [ ] Навести порядок в базе данных.
+
 - [ ] Новый проект VeloPipec — загрузить на codlod.com.
 
-<h3 align="center">🎯 Текущие задачи</h3>
+<div>&nbsp;</div>
 
-- [ ] Add news and production on codlod.com.
-- [ ] Add new design for main page MyRating.
+</td>
+</tr>
+
+<!-- ROW 2: MOOD + FOCUS -->
+<tr>
+<td width="55%" valign="top">
+
+<h3 align="center">☕️ Настроение месяца</h3>
+
+- 🍁 **Цвет:** тёплый янтарный
+- 🧣 **Атмосфера:** пледы, дождь и уютные вечера
+- 📚 **Цель:** больше времени для себя
+- ✨ **Девиз:** маленькие шаги — большие перемены
+
+<div>&nbsp;</div>
+
+</td>
+<td width="45%" valign="top">
 
 <h3 align="center">📌 Фокус месяца</h3>
 
 - 🚀 Развитие собственных проектов.
 - 💻 Изучение новых технологий.
-- 🎨 Дизайн и интерфейсы.
-- ⚙️ Архитектура проектов.
+- 🎨 Работа над дизайном и интерфейсами.
+- ⚙️ Улучшение архитектуры проектов.
+
+<div>&nbsp;</div>
 
 </td>
 </tr>
+
+<!-- ROW 3: RESULTS + TASKS -->
+<tr>
+<td width="55%" valign="top">
+
+<h3 align="center">📊 Итоги месяца</h3>
+
+<table align="center">
+<thead>
+<tr>
+<th align="center">Показатель</th>
+<th align="center">Результат</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">✅ Выполнено задач</td><td align="center">0</td></tr>
+<tr><td align="center">💡 Новые идеи</td><td align="center">0</td></tr>
+<tr><td align="center">🚀 Новые проекты</td><td align="center">0</td></tr>
+</tbody>
+</table>
+
+<div>&nbsp;</div>
+
+</td>
+<td width="45%" valign="top">
+
+<h3 align="center">🎯 Текущие задачи</h3>
+
+- [ ] Add news and production on codlod.com.
+
+- [ ] Add new design for main page MyRating.
+
+<div>&nbsp;</div>
+
+</td>
+</tr>
+
+<!-- ROW 4: NOTES + IMPORTANT DATES -->
+<tr>
+<td width="55%" valign="top">
+
+<h3 align="center">💭 Заметки</h3>
+
+- 
+- 
+- 
+
+<div>&nbsp;</div>
+
+</td>
+<td width="45%" valign="top">
+
+<h3 align="center">🌟 Важные даты</h3>
+
+<table align="center">
+<thead>
+<tr>
+<th align="center">Дата</th>
+<th align="center">Событие</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+</tbody>
+</table>
+
+<div>&nbsp;</div>
+
+</td>
+</tr>
+
+<!-- ROW 5: WELCOME + ACHIEVEMENTS -->
+<tr>
+<td width="55%" valign="middle">
+
+<p align="center">
+🍂 🧡 🍁 ☕️ 🍁 🧡 🍂
+<br>
+<b>Welcome, November!</b>
+<br>
+<i>Make every day count.</i>
+</p>
+
+<div>&nbsp;</div>
+
+</td>
+<td width="45%" valign="top">
+
+<h3 align="center">🏆 Достижения</h3>
+
+- 🌱 Новые начинания.
+- 💡 Новые идеи.
+- 🚀 Движение вперёд.
+
+<div>&nbsp;</div>
+
+</td>
+</tr>
+
 </tbody>
 </table>
 
