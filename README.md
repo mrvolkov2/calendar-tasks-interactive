@@ -1,158 +1,232 @@
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C5CE7,100:00CEC9&height=140&section=header&text=Development%20Diary&fontSize=36&fontColor=ffffff&fontAlignY=32&animation=twinkling" width="100%"/>
+
+### 📝&nbsp;notes&nbsp;&nbsp;·&nbsp;&nbsp;🗂️&nbsp;plans&nbsp;&nbsp;·&nbsp;&nbsp;📅&nbsp;[calendar](https://mrvolkov2.github.io/calendar-tasks-interactive/)
+![Streak](https://img.shields.io/badge/day%20streak-♾️🔥-2D3748?style=for-the-badge)
+![Last update](https://img.shields.io/badge/updated-03.12.2026-2D3748?style=for-the-badge)
+
+</div>
+
+
+# ❄️ Декабрь 2026 ⛄
+
+> *«Зима — это время тёплого света, горячего чая и добрых мыслей о самом важном»* ☕️
+
+<p align="center">✨ <i>A little space for memories, thoughts and moments.</i> ✨</p>
+
+<table>
+<tbody>
+
+<!-- ROW 1: CALENDAR + PLANS -->
+<tr>
+<td width="55%" valign="top">
+
+<h3 align="center">🗓️ Календарь</h3>
+
+<img src="./assets/stars.svg" width="100%" alt="Мерцающие звёзды"/>
+
+<table align="center">
+<thead>
+<tr>
+<th align="center">Пн</th><th align="center">Вт</th><th align="center">Ср</th><th align="center">Чт</th><th align="center">Пт</th><th align="center">Сб</th><th align="center">Вс</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center"></td><td align="center"><b>1</b></td><td align="center">2</td><td align="center">3</td><td align="center">4</td><td align="center">5</td><td align="center">6</td></tr>
+<tr><td align="center">7</td><td align="center">8</td><td align="center">9</td><td align="center">10</td><td align="center">11</td><td align="center">12</td><td align="center">13</td></tr>
+<tr><td align="center">14</td><td align="center">15</td><td align="center">16</td><td align="center">17</td><td align="center">18</td><td align="center">19</td><td align="center">20</td></tr>
+<tr><td align="center">21</td><td align="center">22</td><td align="center">23</td><td align="center">24</td><td align="center">25</td><td align="center">26</td><td align="center">27</td></tr>
+<tr><td align="center">28</td><td align="center">29</td><td align="center">30</td><td align="center"><b>31</b></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
+</tbody>
+</table>
+
+<img src="./assets/snow.svg" width="100%" alt="Падающий снег"/>
+
+</td>
+<td width="45%" valign="top">
+
+<details>
+<summary><b>📝 Мои планы</b></summary>
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+</details>
+
+</td>
+</tr>
+
+<!-- ROW 2: PROGRESS + FOCUS -->
+<tr>
+<td width="55%" valign="top">
+
+<!--
+  ОБНОВЛЕНИЕ ПРОГРЕССА ВРУЧНУЮ (3 места ниже + дата в бейдже updated вверху):
+  1) X / 31 days passed       — X = сегодняшнее число
+  2) NN.N% of December        — NN.N = X / 31 * 100
+  3) progress-bar.xyz/NN/     — NN = округлённый процент
+  4) эмодзи-шкала: заполненных ▰ = округлить(процент / 10), остальное ▱ (всего 10)
+-->
+<details open>
+<summary><b>⏳ December Progress</b></summary>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:080d1b,50:102a43,100:164e63&height=190&section=header&text=Development%20Diary&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Notes%20%7C%20Plans%20%7C%20Memories&descAlignY=60&descSize=16" width="100%" />
-</p>
-
-<p align="center">
-  📝 <b>notes</b> &nbsp;·&nbsp; 🗂️ <b>plans</b> &nbsp;·&nbsp;
-  📅 <a href="https://mrvolkov2.github.io/calendar-tasks-interactive/">calendar</a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/day%20streak-%E2%99%BE%EF%B8%8F%F0%9F%94%A5-2D3748?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/updated-03.12.2026-2D3748?style=for-the-badge" />
-</p>
-
----
-
-# ❄️ December 2026 — My Journal
-
-<p align="center">
-  ✨ <b>A little space for memories, thoughts and moments.</b> ✨
-</p>
-
----
-
-## ❄️ December Calendar
-
-<p align="center">
-  <img src="./assets/snow-1.gif" width="100%" alt="Winter stars and falling snow" />
-</p>
-
-| Mon | Tue | Wed | Thu | Fri | Sat | Sun |
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| | 1 | **2** | 3 | 4 | 5 | 6 |
-| 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-| 14 | 15 | 16 | 17 | 18 | 19 | 20 |
-| 21 | 22 | 23 | 24 | 25 | 26 | 27 |
-| 28 | 29 | 30 | 31 | | | |
-
-<p align="center">
-  <img src="./assets/snow-1.gif" width="100%" alt="Winter stars and falling snow" />
-</p>
-
-### ⏳ December Progress
-
-<p align="center">
-  <b>2 / 31 days passed</b>
+  <b>3 / 31 days passed</b>
   <br/>
-  <sub>6.45% of December completed</sub>
+  <sub>9.7% of December completed</sub>
 </p>
 
 <p align="center">
-  <img src="https://progress-bar.xyz/6/?width=500&color=38bdf8&title=December%20Progress" width="100%" alt="December progress" />
+  <img src="https://progress-bar.xyz/10/?width=500&color=38bdf8&title=December%20Progress" width="100%" alt="December progress"/>
 </p>
 
 <p align="center">
+  ❄️ ▰▱▱▱▱▱▱▱▱▱ 🎄
+  <br/>
   <i>The month is just beginning ✨</i>
 </p>
 
----
+</details>
 
-## 📝 Notes
+</td>
+<td width="45%" valign="top">
 
 <details>
-<summary>📌 December 1–7</summary>
+<summary><b>📌 Фокус месяца</b></summary>
 
-- [ ] December 1 —
-- [ ] December 2 —
-- [ ] December 3 —
-- [ ] December 4 —
-- [ ] December 5 —
-- [ ] December 6 —
-- [ ] December 7 —
+- 🚀 Развитие собственных проектов.
+- 💻 Изучение новых технологий.
+- 🎨 Работа над дизайном и интерфейсами.
+- ⚙️ Улучшение архитектуры проектов.
 
 </details>
 
-<details>
-<summary>📌 December 8–14</summary>
+</td>
+</tr>
 
-- [ ] December 8 —
-- [ ] December 9 —
-- [ ] December 10 —
-- [ ] December 11 —
-- [ ] December 12 —
-- [ ] December 13 —
-- [ ] December 14 —
+<!-- ROW 3: MOOD OF THE MONTH + TASKS -->
+<tr>
+<td width="55%" valign="top">
+
+<details>
+<summary><b>❄️ Настроение месяца</b></summary>
+
+- 💙 **Цвет:** морозный голубой
+- 🕯️ **Атмосфера:** гирлянды, снег и горячий чай
+- 📚 **Цель:** спокойно завершить год
+- ✨ **Девиз:** каждый день — новая страница
 
 </details>
 
-<details>
-<summary>📌 December 15–21</summary>
+</td>
+<td width="45%" valign="top">
 
-- [ ] December 15 —
-- [ ] December 16 —
-- [ ] December 17 —
-- [ ] December 18 —
-- [ ] December 19 —
-- [ ] December 20 —
-- [ ] December 21 —
+<details>
+<summary><b>🎯 Текущие задачи</b></summary>
+
+- [ ] Add news and production on codlod.com.
+
+- [ ] Add new design for main page MyRating.
 
 </details>
 
-<details>
-<summary>📌 December 22–28</summary>
+</td>
+</tr>
 
-- [ ] December 22 —
-- [ ] December 23 —
-- [ ] December 24 —
-- [ ] December 25 —
-- [ ] December 26 —
-- [ ] December 27 —
-- [ ] December 28 —
+<!-- ROW 4: MOOD TRACKER (full width) -->
+<tr>
+<td colspan="2" valign="top">
+
+<details>
+<summary><b>🌙 Трекер настроения</b> (по неделям)</summary>
+
+<br>
+
+<table align="center">
+<thead>
+<tr>
+<th align="center">Неделя</th><th align="center">Пн</th><th align="center">Вт</th><th align="center">Ср</th><th align="center">Чт</th><th align="center">Пт</th><th align="center">Сб</th><th align="center">Вс</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center"><b>1–6</b></td><td align="center">—</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
+<tr><td align="center"><b>7–13</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
+<tr><td align="center"><b>14–20</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
+<tr><td align="center"><b>21–27</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
+<tr><td align="center"><b>28–31</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">—</td><td align="center">—</td><td align="center">—</td></tr>
+</tbody>
+</table>
+
+<p align="center"><sub>Заменяй ▫️ на эмодзи настроения дня</sub></p>
+
+<p align="center">
+<b>Легенда настроения:</b>
+<br>
+🤩 Потрясающе &nbsp;·&nbsp; 😊 Счастлив &nbsp;·&nbsp; 🙂 Хорошо &nbsp;·&nbsp; 😐 Нормально &nbsp;·&nbsp; 😔 Не очень &nbsp;·&nbsp; 🌧️ Тяжёлый день
+</p>
 
 </details>
 
-<details>
-<summary>📌 December 29–31</summary>
+</td>
+</tr>
 
-- [ ] December 29 —
-- [ ] December 30 —
-- [ ] December 31 —
+<!-- ROW 5: NOTES + IMPORTANT DATES -->
+<tr>
+<td width="55%" valign="top">
+
+<details>
+<summary><b>💭 Заметки</b></summary>
+
+- 
+- 
+- 
 
 </details>
 
----
+</td>
+<td width="45%" valign="top">
 
-## 🌙 Mood Tracker
+<details>
+<summary><b>🌟 Важные даты</b></summary>
 
-| Date | Mood | Notes |
-|:---:|:---:|:---|
-| 01 | 😊 | |
-| 02 | 🙂 | |
-| 03 | | |
-| 04 | | |
-| 05 | | |
-| 06 | | |
-| 07 | | |
-| 08–14 | | |
-| 15–21 | | |
-| 22–28 | | |
-| 29–31 | | |
+<table align="center">
+<thead>
+<tr>
+<th align="center">Дата</th>
+<th align="center">Событие</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+</tbody>
+</table>
 
-**Mood legend:**
+</details>
 
-- 🤩 Amazing
-- 😊 Happy
-- 🙂 Good
-- 😐 Normal
-- 😔 Not great
-- 🌧️ Difficult day
+</td>
+</tr>
 
----
+<!-- ROW 6: CLOSING PHRASE + DECEMBER RESULTS -->
+<tr>
+<td width="55%" valign="middle">
 
-## 🏆 December Results
+<p align="center">
+❄️ 💙 ⛄ ☕️ ⛄ 💙 ❄️
+<br>
+<b>❄️ Every day is another page in your story. ❄️</b>
+<br>
+<i>December 2026 · Made with ❤️</i>
+</p>
+
+</td>
+<td width="45%" valign="top">
+
+<details>
+<summary><b>🏆 December results</b></summary>
 
 **My achievements:**
 
@@ -172,212 +246,40 @@
 
 > 
 
----
+</details>
 
-## 🎯 Goals for December
+</td>
+</tr>
 
-- [ ] Personal goals
-- [ ] New experiences
-- [ ] Learn something new
-- [ ] Finish an important project
-- [ ] Make more memories
+</tbody>
+</table>
 
 ---
 
-<p align="center">
-  <b>❄️ Every day is another page in your story. ❄️</b>
-  <br/>
-  <sub>December 2026 · Made with ❤️</sub>
-</p>
+## 🗓️ Ноябрь 2026
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:164e63,50:102a43,100:080d1b&height=100&section=footer" width="100%" />
-</p>
-
-
-
-
-
-
-# 🍁 Ноябрь 2026 🍂
+| Пн | Вт | Ср | Чт | Пт | Сб | Вс |
+|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
+|    |    |    |    |    |    | 1  |
+| 2  | 3  | 4  | 5  | 6  | 7  | 8  |
+| 9  | 10 | 11 | 12 | 13 | 14 | 15 |
+| 16 | 17 | 18 | 19 | 20 | 21 | 22 |
+| 23 | 24 | 25 | 26 | 27 | 28 | 29 |
+| 30 |    |    |    |    |    |    |
 
 > *«Осень — это время собирать тёплые моменты, даже когда за окном холодно»* ☕️
 
-<table>
-<tbody>
-
-<!-- ROW 1: CALENDAR + PLANS -->
-<tr>
-<td width="55%" valign="top">
-
-<h3 align="center">🗓️ Календарь</h3>
-
-<table align="center">
-<thead>
-<tr>
-<th align="center">Пн</th><th align="center">Вт</th><th align="center">Ср</th><th align="center">Чт</th><th align="center">Пт</th><th align="center">Сб</th><th align="center">Вс</th>
-</tr>
-</thead>
-<tbody>
-<tr><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"><b>1</b></td></tr>
-<tr><td align="center">2</td><td align="center">3</td><td align="center">4</td><td align="center">5</td><td align="center">6</td><td align="center">7</td><td align="center">8</td></tr>
-<tr><td align="center">9</td><td align="center">10</td><td align="center">11</td><td align="center">12</td><td align="center">13</td><td align="center">14</td><td align="center">15</td></tr>
-<tr><td align="center">16</td><td align="center">17</td><td align="center">18</td><td align="center">19</td><td align="center">20</td><td align="center">21</td><td align="center">22</td></tr>
-<tr><td align="center">23</td><td align="center">24</td><td align="center">25</td><td align="center">26</td><td align="center">27</td><td align="center">28</td><td align="center">29</td></tr>
-<tr><td align="center"><b>30</b></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td><td align="center"></td></tr>
-</tbody>
-</table>
-
-<div>&nbsp;</div>
-
-</td>
-<td width="45%" valign="top">
-
-<h3 align="center">📝 Мои планы</h3>
-
+## 📍 Мои планы
 - [ ] Новый дизайн для остальных страниц MyRating.
-
 - [ ] Попробовать 3D motion на странице энциклопедии.
-
 - [ ] Навести порядок в базе данных.
-
 - [ ] Новый проект VeloPipec — загрузить на codlod.com.
 
-<div>&nbsp;</div>
-
-</td>
-</tr>
-
-<!-- ROW 2: MOOD + FOCUS -->
-<tr>
-<td width="55%" valign="top">
-
-<h3 align="center">☕️ Настроение месяца</h3>
-
-- 🍁 **Цвет:** тёплый янтарный
-- 🧣 **Атмосфера:** пледы, дождь и уютные вечера
-- 📚 **Цель:** больше времени для себя
-- ✨ **Девиз:** маленькие шаги — большие перемены
-
-<div>&nbsp;</div>
-
-</td>
-<td width="45%" valign="top">
-
-<h3 align="center">📌 Фокус месяца</h3>
-
-- 🚀 Развитие собственных проектов.
-- 💻 Изучение новых технологий.
-- 🎨 Работа над дизайном и интерфейсами.
-- ⚙️ Улучшение архитектуры проектов.
-
-<div>&nbsp;</div>
-
-</td>
-</tr>
-
-<!-- ROW 3: RESULTS + TASKS -->
-<tr>
-<td width="55%" valign="top">
-
-<h3 align="center">📊 Итоги месяца</h3>
-
-<table align="center">
-<thead>
-<tr>
-<th align="center">Показатель</th>
-<th align="center">Результат</th>
-</tr>
-</thead>
-<tbody>
-<tr><td align="center">✅ Выполнено задач</td><td align="center">0</td></tr>
-<tr><td align="center">💡 Новые идеи</td><td align="center">0</td></tr>
-<tr><td align="center">🚀 Новые проекты</td><td align="center">0</td></tr>
-</tbody>
-</table>
-
-<div>&nbsp;</div>
-
-</td>
-<td width="45%" valign="top">
-
-<h3 align="center">🎯 Текущие задачи</h3>
-
+## 🎯 Текущие задачи
 - [ ] Add news and production on codlod.com.
-
 - [ ] Add new design for main page MyRating.
 
-<div>&nbsp;</div>
-
-</td>
-</tr>
-
-<!-- ROW 4: NOTES + IMPORTANT DATES -->
-<tr>
-<td width="55%" valign="top">
-
-<h3 align="center">💭 Заметки</h3>
-
-- 
-- 
-- 
-
-<div>&nbsp;</div>
-
-</td>
-<td width="45%" valign="top">
-
-<h3 align="center">🌟 Важные даты</h3>
-
-<table align="center">
-<thead>
-<tr>
-<th align="center">Дата</th>
-<th align="center">Событие</th>
-</tr>
-</thead>
-<tbody>
-<tr><td align="center">—</td><td align="center">—</td></tr>
-<tr><td align="center">—</td><td align="center">—</td></tr>
-<tr><td align="center">—</td><td align="center">—</td></tr>
-</tbody>
-</table>
-
-<div>&nbsp;</div>
-
-</td>
-</tr>
-
-<!-- ROW 5: WELCOME + ACHIEVEMENTS -->
-<tr>
-<td width="55%" valign="middle">
-
-<p align="center">
-🍂 🧡 🍁 ☕️ 🍁 🧡 🍂
-<br>
-<b>Welcome, November!</b>
-<br>
-<i>Make every day count.</i>
-</p>
-
-<div>&nbsp;</div>
-
-</td>
-<td width="45%" valign="top">
-
-<h3 align="center">🏆 Достижения</h3>
-
-- 🌱 Новые начинания.
-- 💡 Новые идеи.
-- 🚀 Движение вперёд.
-
-<div>&nbsp;</div>
-
-</td>
-</tr>
-
-</tbody>
-</table>
+📌 **Фокус месяца:** развитие собственных проектов · изучение новых технологий · дизайн и интерфейсы · архитектура проектов.
 
 ---
 
