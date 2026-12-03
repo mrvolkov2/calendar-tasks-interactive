@@ -53,8 +53,7 @@
   3) progress-bar.xyz/NN/     — NN = округлённый процент
   4) эмодзи-шкала: заполненных ▰ = округлить(процент / 10), остальное ▱ (всего 10)
 -->
-<details open>
-<summary><b>⏳ December Progress</b></summary>
+<h3 align="center">⏳ December Progress</h3>
 
 <p align="center">
   <b>3 / 31 days passed</b>
@@ -71,8 +70,6 @@
   <br/>
   <i>The month is just beginning ✨</i>
 </p>
-
-</details>
 
 </td>
 </tr>
