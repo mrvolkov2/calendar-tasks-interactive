@@ -73,26 +73,13 @@
 <table align="center">
 <thead>
 <tr>
-<th align="center">1–6</th><th align="center">7–13</th><th align="center">14–20</th>
+<th align="center">1–6</th><th align="center">7–13</th><th align="center">14–20</th><th align="center">21–27</th><th align="center">28–31</th>
 </tr>
 </thead>
 <tbody>
-<tr><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
+<tr><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
 </tbody>
 </table>
-
-<table align="center">
-<thead>
-<tr>
-<th align="center">21–27</th><th align="center">28–31</th>
-</tr>
-</thead>
-<tbody>
-<tr><td align="center">▫️</td><td align="center">▫️</td></tr>
-</tbody>
-</table>
-
-<p align="center"><sub>Заменяй ▫️ на эмодзи настроения недели</sub></p>
 
 <p align="center">
 <b>Легенда настроения:</b>
