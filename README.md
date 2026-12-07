@@ -77,7 +77,7 @@
 </tr>
 </thead>
 <tbody>
-<tr><td align="center">▫️▫️▫️▫️▫️▫️</td><td align="center">▫️▫️▫️▫️▫️▫️▫️</td><td align="center">▫️▫️▫️▫️▫️▫️▫️</td></tr>
+<tr><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
 </tbody>
 </table>
 
@@ -88,11 +88,11 @@
 </tr>
 </thead>
 <tbody>
-<tr><td align="center">▫️▫️▫️▫️▫️▫️▫️</td><td align="center">▫️▫️▫️▫️</td></tr>
+<tr><td align="center">▫️</td><td align="center">▫️</td></tr>
 </tbody>
 </table>
 
-<p align="center"><sub>Заменяй ▫️ на эмодзи настроения дня</sub></p>
+<p align="center"><sub>Заменяй ▫️ на эмодзи настроения недели</sub></p>
 
 <p align="center">
 <b>Легенда настроения:</b>
