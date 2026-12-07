@@ -56,7 +56,7 @@
 <h3 align="center">⏳ December Progress</h3>
 
 <p align="center">
-  <b>6 / 31 days passed</b>
+  <b> 7 / 31 days passed</b>
   <br/>
   <sub19.1% of December completed</sub>
 </p>
