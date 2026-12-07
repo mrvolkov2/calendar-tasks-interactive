@@ -15,6 +15,12 @@
 
 <p align="center">🌠 <i>A little space for memories, thoughts and moments.</i> 🌠</p>
 
+<table>
+<tbody>
+
+<tr>
+<td valign="top">
+
 <h3 align="center">🗓️ Календарь</h3>
 
 <img src="./assets/stars.svg" width="100%" alt="Мерцающие звёзды"/>
@@ -35,6 +41,12 @@
 </table>
 
 <img src="./assets/snow.svg" width="100%" alt="Падающий снег"/>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
 
 <!--
   ОБНОВЛЕНИЕ ПРОГРЕССА ВРУЧНУЮ (3 места ниже + дата в бейдже updated вверху):
@@ -61,12 +73,24 @@
   <i>The month is just beginning ✨</i>
 </p>
 
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
 <h3 align="center">❄️ Настроение месяца</h3>
 
 - 💙 **Цвет:** морозный голубой
 - 🕯️ **Атмосфера:** гирлянды, снег и горячий чай
 - 📚 **Цель:** спокойно завершить год
 - ✨ **Девиз:** каждый день — новая страница
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
 
 <h3 align="center">🌙 Трекер настроения</h3>
 
@@ -86,6 +110,12 @@
 <br>
 🤩 Потрясающе &nbsp;·&nbsp; 😊 Счастлив &nbsp;·&nbsp; 🙂 Хорошо &nbsp;·&nbsp; 😐 Нормально &nbsp;·&nbsp; 😔 Не очень &nbsp;·&nbsp; 🌧️ Тяжёлый день
 </p>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
 
 <h3 align="center">🏆 December results</h3>
 
@@ -107,6 +137,12 @@
 
 > 
 
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
 <p align="center">
 ❄️ 💙 ⛄ ☕️ ⛄ 💙 ❄️
 <br>
@@ -114,6 +150,12 @@
 <br>
 <i>December 2026 · Made with ❤️</i>
 </p>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
 
 <details>
 <summary><b>📝 Мои планы</b></summary>
@@ -123,6 +165,12 @@
 - [ ] 
 
 </details>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
 
 <details>
 <summary><b>📌 Фокус месяца</b></summary>
@@ -134,6 +182,12 @@
 
 </details>
 
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
 <details>
 <summary><b>🎯 Текущие задачи</b></summary>
 
@@ -143,6 +197,12 @@
 
 </details>
 
+</td>
+</tr>
+
+<tr>
+<td valign="top">
+
 <details>
 <summary><b>💭 Заметки</b></summary>
 
@@ -151,6 +211,12 @@
 - 
 
 </details>
+
+</td>
+</tr>
+
+<tr>
+<td valign="top">
 
 <details>
 <summary><b>🌟 Важные даты</b></summary>
@@ -170,6 +236,12 @@
 </table>
 
 </details>
+
+</td>
+</tr>
+
+</tbody>
+</table>
 
 ---
 
