@@ -64,7 +64,7 @@
 </p>
 
 <p align="center">
-  <img src="https://progress-bar.xyz/23/?width=500&color=38bdf8&title=December%20Progress" width="100%" alt="December progress"/>
+  <img src="https://progress-bar.xyz/23/?width=500&color=38bdf8&title=December%20Progress--------->" width="100%" alt="December progress"/>
 </p>
 
 <p align="center">
