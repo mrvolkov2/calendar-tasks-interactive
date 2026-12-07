@@ -15,13 +15,6 @@
 
 <p align="center">🌠 <i>A little space for memories, thoughts and moments.</i> 🌠</p>
 
-<table>
-<tbody>
-
-<!-- ROW 1: CALENDAR + PROGRESS -->
-<tr>
-<td width="55%" valign="top">
-
 <h3 align="center">🗓️ Календарь</h3>
 
 <img src="./assets/stars.svg" width="100%" alt="Мерцающие звёзды"/>
@@ -42,9 +35,6 @@
 </table>
 
 <img src="./assets/snow.svg" width="100%" alt="Падающий снег"/>
-
-</td>
-<td width="45%" valign="top">
 
 <!--
   ОБНОВЛЕНИЕ ПРОГРЕССА ВРУЧНУЮ (3 места ниже + дата в бейдже updated вверху):
@@ -71,88 +61,34 @@
   <i>The month is just beginning ✨</i>
 </p>
 
-</td>
-</tr>
-
-<!-- ROW 2: PLANS + FOCUS -->
-<tr>
-<td width="55%" valign="top">
-
-<details>
-<summary><b>📝 Мои планы</b></summary>
-
-- [ ] 
-- [ ] 
-- [ ] 
-
-</details>
-
-</td>
-<td width="45%" valign="top">
-
-<details>
-<summary><b>📌 Фокус месяца</b></summary>
-
-- 🚀 Развитие собственных проектов.
-- 💻 Изучение новых технологий.
-- 🎨 Работа над дизайном и интерфейсами.
-- ⚙️ Улучшение архитектуры проектов.
-
-</details>
-
-</td>
-</tr>
-
-<!-- ROW 3: MOOD OF THE MONTH + TASKS -->
-<tr>
-<td width="55%" valign="top">
-
-<details>
-<summary><b>❄️ Настроение месяца</b></summary>
+<h3 align="center">❄️ Настроение месяца</h3>
 
 - 💙 **Цвет:** морозный голубой
 - 🕯️ **Атмосфера:** гирлянды, снег и горячий чай
 - 📚 **Цель:** спокойно завершить год
 - ✨ **Девиз:** каждый день — новая страница
 
-</details>
-
-</td>
-<td width="45%" valign="top">
-
-<details>
-<summary><b>🎯 Текущие задачи</b></summary>
-
-- [ ] Add news and production on codlod.com.
-
-- [ ] Add new design for main page MyRating.
-
-</details>
-
-</td>
-</tr>
-
-<!-- ROW 4: MOOD TRACKER (full width) -->
-<tr>
-<td colspan="2" valign="top">
-
-<details>
-<summary><b>🌙 Трекер настроения</b> (по неделям)</summary>
-
-<br>
+<h3 align="center">🌙 Трекер настроения</h3>
 
 <table align="center">
 <thead>
 <tr>
-<th align="center">Неделя</th><th align="center">Пн</th><th align="center">Вт</th><th align="center">Ср</th><th align="center">Чт</th><th align="center">Пт</th><th align="center">Сб</th><th align="center">Вс</th>
+<th align="center">1–6</th><th align="center">7–13</th><th align="center">14–20</th>
 </tr>
 </thead>
 <tbody>
-<tr><td align="center"><b>1–6</b></td><td align="center">—</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
-<tr><td align="center"><b>7–13</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
-<tr><td align="center"><b>14–20</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
-<tr><td align="center"><b>21–27</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
-<tr><td align="center"><b>28–31</b></td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">—</td><td align="center">—</td><td align="center">—</td></tr>
+<tr><td align="center">▫️▫️▫️▫️▫️▫️</td><td align="center">▫️▫️▫️▫️▫️▫️▫️</td><td align="center">▫️▫️▫️▫️▫️▫️▫️</td></tr>
+</tbody>
+</table>
+
+<table align="center">
+<thead>
+<tr>
+<th align="center">21–27</th><th align="center">28–31</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">▫️▫️▫️▫️▫️▫️▫️</td><td align="center">▫️▫️▫️▫️</td></tr>
 </tbody>
 </table>
 
@@ -164,55 +100,7 @@
 🤩 Потрясающе &nbsp;·&nbsp; 😊 Счастлив &nbsp;·&nbsp; 🙂 Хорошо &nbsp;·&nbsp; 😐 Нормально &nbsp;·&nbsp; 😔 Не очень &nbsp;·&nbsp; 🌧️ Тяжёлый день
 </p>
 
-</details>
-
-</td>
-</tr>
-
-<!-- ROW 5: NOTES + IMPORTANT DATES -->
-<tr>
-<td width="55%" valign="top">
-
-<details>
-<summary><b>💭 Заметки</b></summary>
-
-- 
-- 
-- 
-
-</details>
-
-</td>
-<td width="45%" valign="top">
-
-<details>
-<summary><b>🌟 Важные даты</b></summary>
-
-<table align="center">
-<thead>
-<tr>
-<th align="center">Дата</th>
-<th align="center">Событие</th>
-</tr>
-</thead>
-<tbody>
-<tr><td align="center">—</td><td align="center">—</td></tr>
-<tr><td align="center">—</td><td align="center">—</td></tr>
-<tr><td align="center">—</td><td align="center">—</td></tr>
-</tbody>
-</table>
-
-</details>
-
-</td>
-</tr>
-
-<!-- ROW 6: DECEMBER RESULTS (full width) -->
-<tr>
-<td colspan="2" valign="top">
-
-<details>
-<summary><b>🏆 December results</b></summary>
+<h3 align="center">🏆 December results</h3>
 
 **My achievements:**
 
@@ -232,14 +120,6 @@
 
 > 
 
-</details>
-
-</td>
-</tr>
-
-</tbody>
-</table>
-
 <p align="center">
 ❄️ 💙 ⛄ ☕️ ⛄ 💙 ❄️
 <br>
@@ -247,6 +127,62 @@
 <br>
 <i>December 2026 · Made with ❤️</i>
 </p>
+
+<details>
+<summary><b>📝 Мои планы</b></summary>
+
+- [ ] 
+- [ ] 
+- [ ] 
+
+</details>
+
+<details>
+<summary><b>📌 Фокус месяца</b></summary>
+
+- 🚀 Развитие собственных проектов.
+- 💻 Изучение новых технологий.
+- 🎨 Работа над дизайном и интерфейсами.
+- ⚙️ Улучшение архитектуры проектов.
+
+</details>
+
+<details>
+<summary><b>🎯 Текущие задачи</b></summary>
+
+- [ ] Add news and production on codlod.com.
+
+- [ ] Add new design for main page MyRating.
+
+</details>
+
+<details>
+<summary><b>💭 Заметки</b></summary>
+
+- 
+- 
+- 
+
+</details>
+
+<details>
+<summary><b>🌟 Важные даты</b></summary>
+
+<table align="center">
+<thead>
+<tr>
+<th align="center">Дата</th>
+<th align="center">Событие</th>
+</tr>
+</thead>
+<tbody>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+<tr><td align="center">—</td><td align="center">—</td></tr>
+</tbody>
+</table>
+
+</details>
 
 ---
 
