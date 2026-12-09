@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="28" viewBox="0 0 400 28">
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="30" viewBox="0 0 700 30">
   <defs>
-    <clipPath id="round"><rect width="400" height="28" rx="6"/></clipPath>
+    <clipPath id="round"><rect width="700" height="30" rx="7"/></clipPath>
     <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
       <stop offset="1" stop-color="#000" stop-opacity=".12"/>
@@ -9,20 +9,21 @@
 
   <g clip-path="url(#round)">
     <!-- фон -->
-    <rect width="400" height="28" fill="#d1d5db"/>
-    <!-- заливка: 29% от 400 = 116 -->
-    <rect width="116" height="28" fill="#38bdf8"/>
+    <rect width="700" height="30" fill="#d1d5db"/>
+    <!-- заливка: 29% от 700 = 203 -->
+    <rect width="203" height="30" fill="#38bdf8"/>
     <!-- блок с названием -->
-    <rect width="92" height="28" fill="#3b7bbf"/>
-    <!-- глянец поверх всего -->
-    <rect width="400" height="28" fill="url(#gloss)"/>
+    <rect width="158" height="30" fill="#3b7bbf"/>
+    <!-- глянец -->
+    <rect width="700" height="30" fill="url(#gloss)"/>
   </g>
 
-  <text x="12" y="19" font-family="Arial, sans-serif" font-size="14"
-        font-weight="bold" fill="#fff">December</text>
+  <text x="12" y="20" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif"
+        font-size="14" fill="#fff">December Progress</text>
 
-  <!-- цифра по центру серой части: 116 + (400-116)/2 = 258 -->
-  <text x="258" y="19" text-anchor="middle" font-family="Arial, sans-serif"
-        font-size="15" font-weight="bold" fill="#fff"
+  <!-- центр серой части: 203 + (700-203)/2 = 451.5 -->
+  <text x="451.5" y="20" text-anchor="middle"
+        font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif"
+        font-size="14" fill="#fff"
         stroke="#0f172a" stroke-width="3" paint-order="stroke">29%</text>
 </svg>
