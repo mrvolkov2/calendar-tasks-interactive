@@ -11,7 +11,7 @@
 
 # ❄️ Декабрь 2026 ⛄
 
-> *«Зима — это время тёплого света, горячего чая и добрых мыслей о самом важном»* ☕️
+> *«Зима — время тёплого света, горячего чая и добрых мыслей о самом важном»* ☕️
 
 <p align="center">🌠 <i>A little space for memories, thoughts and moments.</i> 🌠</p>
 
@@ -68,7 +68,7 @@
 </p>
 
 <p align="center">
-  ❄️ ▰▰▱▱▱▱▱▱▱▱ 🎄
+  ❄️ ▰▰▰▱▱▱▱▱▱▱ 🎄
   <br/>
   <i> One step closer to the heart of December 💙 </i>
 </p>
