@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="30" viewBox="0 0 700 30">
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="30" viewBox="0 0 360 30">
   <defs>
-    <clipPath id="round"><rect width="700" height="30" rx="7"/></clipPath>
+    <clipPath id="round"><rect width="360" height="30" rx="7"/></clipPath>
     <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
       <stop offset="1" stop-color="#000" stop-opacity=".12"/>
@@ -8,21 +8,23 @@
   </defs>
 
   <g clip-path="url(#round)">
-    <!-- фон -->
-    <rect width="700" height="30" fill="#d1d5db"/>
-    <!-- голубой: прошедшие дни + один день = 700 * 10/31 = 225.8 -->
-    <rect width="225.8" height="30" fill="#38bdf8"/>
-    <!-- темно-синий: прошедшие дни = 700 * 9/31 = 203.2 -->
-    <rect width="203.2" height="30" fill="#3b7bbf"/>
+    <!-- серый фон шкалы -->
+    <rect width="360" height="30" fill="#d1d5db"/>
+    <!-- голубой: 10 дней из 31 на шкале шириной 180: 180*10/31 = 58.1, старт x=180 -->
+    <rect x="180" width="58.1" height="30" fill="#38bdf8"/>
+    <!-- темно-синий: 9 дней: 180*9/31 = 52.3 -->
+    <rect x="180" width="52.3" height="30" fill="#3b7bbf"/>
+    <!-- блок названия -->
+    <rect width="180" height="30" fill="#2c5f99"/>
     <!-- глянец -->
-    <rect width="700" height="30" fill="url(#gloss)"/>
+    <rect width="360" height="30" fill="url(#gloss)"/>
   </g>
 
-  <text x="12" y="20" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif"
-        font-size="14" fill="#fff">December Progress</text>
+  <text x="12" y="21" font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif"
+        font-size="16" fill="#fff">December Progress</text>
 
-  <!-- центр серой части: 225.8 + (700 - 225.8) / 2 = 462.9 -->
-  <text x="462.9" y="20" text-anchor="middle"
+  <!-- центр серой части: 180 + 58.1 + (180 - 58.1) / 2 = 299 -->
+  <text x="299" y="21" text-anchor="middle"
         font-family="Verdana, 'DejaVu Sans', Geneva, sans-serif"
-        font-size="14" fill="#fff">29%</text>
+        font-size="16" fill="#fff">29%</text>
 </svg>
