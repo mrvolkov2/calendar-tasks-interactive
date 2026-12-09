@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="30" viewBox="0 0 360 30">
   <defs>
-    <clipPath id="round"><rect width="360" height="30" rx="7"/></clipPath>
+    <clipPath id="round"><rect width="200" height="30" rx="7"/></clipPath>
     <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
       <stop offset="1" stop-color="#000" stop-opacity=".12"/>
