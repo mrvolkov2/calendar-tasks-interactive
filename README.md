@@ -64,12 +64,10 @@
 </p>
 
 
-
 <p align="center">
-  <img src="https://progress-bar.xyz/29/?width=200&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December%20Progress&color=38bdf8&style=flat"
-       width="100%" alt="December progress"/>
+  <img src="https://progress-bar.xyz/29/?width=500&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December&style=flat"
+       width="100%" alt="December%20progress"/>
 </p>
-
 
 
 <p align="center">
