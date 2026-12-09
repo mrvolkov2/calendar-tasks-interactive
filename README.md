@@ -70,7 +70,7 @@
 <p align="center">
   ❄️ ▰▰▱▱▱▱▱▱▱▱ 🎄
   <br/>
-  <i>The month is just beginning ✨</i>
+  <i> One step closer to the heart of December 💙 </i>
 </p>
 
 </td>
