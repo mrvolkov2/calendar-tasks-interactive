@@ -60,7 +60,7 @@
 <p align="center">
   <b> 9 / 31 days passed</b>
   <br/>
-  <sub>28.6% of December completed</sub>
+  <sub>29.0% of December completed</sub>
 </p>
 
 <p align="center">
