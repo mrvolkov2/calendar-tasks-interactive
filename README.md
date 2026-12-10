@@ -4,7 +4,7 @@
 
 ### 📝&nbsp;notes&nbsp;&nbsp;·&nbsp;&nbsp;🗂️&nbsp;plans&nbsp;&nbsp;·&nbsp;&nbsp;📅&nbsp;[calendar](https://mrvolkov2.github.io/calendar-tasks-interactive/)
 ![Streak](https://img.shields.io/badge/day%20streak-♾️🔥-2D3748?style=for-the-badge)
-![Last update](https://img.shields.io/badge/updated-09.12.2026-2D3748?style=for-the-badge)
+![Last update](https://img.shields.io/badge/updated-10.12.2026-2D3748?style=for-the-badge)
 
 </div>
 
@@ -58,9 +58,9 @@
 <h3 align="center">⏳ December Progress</h3>
 
 <p align="center">
-  <b> 9 / 31 days passed</b>
+  <b> 10 / 31 days passed</b>
   <br/>
-  <sub>29.0% of December completed</sub>
+  <sub>31.0% of December completed</sub>
 </p>
 
 <p align="center">
@@ -68,7 +68,7 @@
 </p>
 
 <p align="center">
-  <img src="https://progress-bar.xyz/29/?width=100&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December%20Progress&style=flat"
+  <img src="https://progress-bar.xyz/31/?width=100&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December%20Progress&style=flat"
        width="100%" alt="December progress"/>
 </p>
 
