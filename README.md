@@ -58,7 +58,7 @@
 <h3 align="center">⏳ December Progress</h3>
 
 <p align="center">
-  <b> 17 / 31 days passed</b>
+  <b> 23 / 31 days passed</b>
   <br/>
   <sub>69 % of December completed</sub>
 </p>
@@ -68,7 +68,7 @@
 </p>
 
 <p align="center">
-  <img src="https://progress-bar.xyz/59/?width=100&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December%20Progress&style=flat"
+  <img src="https://progress-bar.xyz/69/?width=100&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December%20Progress&style=flat"
        width="100%" alt="December progress"/>
 </p>
 
