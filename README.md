@@ -107,7 +107,7 @@
 </tr>
 </thead>
 <tbody>
-<tr><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td><td align="center">▫️</td></tr>
+<tr><td align="center">🙂</td><td align="center">😊</td><td align="center">🤩</td><td align="center">▫️</td><td align="center">▫️</td></tr>
 </tbody>
 </table>
 
