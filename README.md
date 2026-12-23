@@ -74,7 +74,7 @@
 
 
 <p align="center">
-  ❄️ 🟦🟦🟦⚪⚪⚪⚪⚪⚪⚪🎄
+  ❄️🟦🟦🟦🟦🟦🟦🟦⚪⚪⚪🎄
   <br/>
   <i> One step closer to the December heart 🤍</i>
 </p>
