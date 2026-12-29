@@ -11,9 +11,9 @@
     <!-- серый фон шкалы -->
     <rect width="360" height="30" fill="#d1d5db"/>
     <!-- голубой: 10 дней из 31 на шкале шириной 180: 180*10/31 = 58.1, старт x=180 -->
-    <rect x="180" width="50" height="30" fill="#38bdf8"/>
+    <rect x="180" width="95" height="30" fill="#38bdf8"/>
     <!-- темно-синий: 9 дней: 180*9/31 = 52.3 -->
-    <rect x="180" width="93" height="30" fill="#3b7bbf"/>
+    <rect x="180" width="90" height="30" fill="#3b7bbf"/>
     <!-- блок названия -->
     <rect width="180" height="30" fill="#2c5f99"/>
     <!-- глянец -->
