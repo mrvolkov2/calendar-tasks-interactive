@@ -58,9 +58,9 @@
 <h3 align="center">⏳ December Progress</h3>
 
 <p align="center">
-  <b> 29 / 31 days passed</b>
+  <b> 30 / 31 days passed</b>
   <br/>
-  <sub>93 % of December completed</sub>
+  <sub>97 % of December completed</sub>
 </p>
 
 <p align="center">
@@ -68,13 +68,13 @@
 </p>
 
 <p align="center">
-  <img src="https://progress-bar.xyz/90/?width=100&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December%20Progress&style=flat"
+  <img src="https://progress-bar.xyz/97/?width=100&progress_color=38bdf8&progress_background=e5e7eb&progress_number_color=ffffff&title=December%20Progress&style=flat"
        width="100%" alt="December progress"/>
 </p>
 
 
 <p align="center">
-  ❄️🟦🟦🟦🟦🟦🟦🟦🟦🟦⚪🎄
+  ❄️🟦🟦🟦🟦🟦🟦🟦🟦🟦🟦🎄
   <br/>
   <i> One step closer to the December heart 🤍</i>
 </p>
